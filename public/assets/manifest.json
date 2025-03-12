@@ -1,0 +1,6 @@
+{
+  "name": "Ember vite reproduction",
+  "short_name": "Ember vite reproduction",
+  "scope": "/",
+  "display": "standalone"
+}
