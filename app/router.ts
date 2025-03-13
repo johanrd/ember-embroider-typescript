@@ -1,4 +1,4 @@
-import EmberRouter from '@ember/routing/router';
+import EmberRouter from '@embroider/router';
 import config from 'ember-embroider-typescript/config/environment';
 
 export default class Router extends EmberRouter {
@@ -7,5 +7,6 @@ export default class Router extends EmberRouter {
 }
 
 Router.map(function () {
-  // Add route declarations here
+  this.route('organization', { path: '/:id' }, function () {
+  });
 });
