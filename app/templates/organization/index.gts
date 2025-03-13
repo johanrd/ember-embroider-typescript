@@ -1,4 +1,4 @@
 <template>
   {{outlet}}
-  OrganizationIndexRouteComponent
+  OrganizationIndexRouteComponent {{@model.name}}
 </template>

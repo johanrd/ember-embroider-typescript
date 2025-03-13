@@ -112,6 +112,7 @@
     "edition": "octane"
   },
   "dependencies": {
-    "@embroider/router": "^2.1.8"
+    "@embroider/router": "^2.1.8",
+    "ember-template-imports": "^4.3.0"
   }
 }
