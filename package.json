@@ -85,7 +85,7 @@
     "ember-page-title": "^9.0.1",
     "ember-qunit": "^9.0.1",
     "ember-resolver": "^13.1.0",
-    "ember-source": "~6.2.0",
+    "ember-source": "^6.4.0-alpha.6",
     "ember-template-lint": "^7.0.1",
     "ember-welcome-page": "^7.0.2",
     "eslint": "^9.22.0",
@@ -126,7 +126,6 @@
     "ember-load-initializers": "^3.0.0",
     "ember-qunit": "^9.0.0",
     "ember-resolver": "^13.0.0",
-    "ember-route-template": "^1.0.3",
     "terser": "^5.39.0",
     "vite": "^6.0.0"
   },
