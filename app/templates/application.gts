@@ -1,4 +1,3 @@
-import { LinkTo } from "@ember/routing"
 <template>
 
   <LinkTo/>
@@ -6,6 +5,8 @@ import { LinkTo } from "@ember/routing"
   <WelcomePage/>
 
   {{localHelper}}
+
+  {{array}}
 
   <LocalTemplateOnlyComponent/>
 
