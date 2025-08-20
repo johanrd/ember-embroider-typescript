@@ -16,10 +16,6 @@ module.exports = async function(defaults) {
     // Add options here
   });
   return compatBuild(app, buildOnce, {
-    splitAtRoutes: ['organization'],
-    staticAddonTestSupportTrees: true,
-    staticAddonTrees: true,
-    staticEmberSource: true,
     staticInvokables: true
   });
 };
