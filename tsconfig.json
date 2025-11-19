@@ -9,6 +9,10 @@
       "ember-embroider-typescript/tests/*": ["tests/*"],
       "ember-embroider-typescript/*": ["app/*"],
       "*": ["types/*"]
-    }
+    },
+    "types": [
+      "@embroider/core/virtual",
+      "vite/client"
+    ]
   }
 }
